@@ -1,0 +1,6 @@
+{
+  "name": "LIFE OS",
+  "description": "A personal productivity, habit discipline, and life management operating system featuring ABINOV BUILDS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
